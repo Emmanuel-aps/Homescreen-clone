@@ -1,0 +1,92 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+#backgroundImg{
+    width: 1536px;
+    height: 744px;
+    position: absolute;
+}
+
+/* ----------------Navbar */
+#navBar{
+    background-color: black;
+    color: white;
+    display: flex;
+}
+
+#minimize{
+    width: 65px;
+}
+
+#battery{
+    height: 25px;
+    margin-left: 670px;
+}
+
+#navParagraph1{
+    margin-top: 5px;
+    margin-left: 650px;
+}
+
+#navParagraph{
+    margin-top: 5px;
+    margin-left: 5px;
+}
+
+
+/* --------------------Middle section */
+.absolute{
+    position: absolute;
+}
+
+#folderImg1{
+    margin-top: 450px;
+    margin-left: 1300px;
+}
+
+#folderImg2{
+    margin-top: 450px;
+    margin-left: 1410px;
+}
+
+#folderImg3{
+    margin-top: 550px;
+    margin-left: 1300px;
+}
+
+#folderImg4{
+    margin-top: 550px;
+    margin-left: 1410px;
+}
+
+
+/* ---------------------footer Section */
+#footerSection{
+    position: relative;
+    width: 500px;
+    background-color: rgb(44, 41, 41);
+    margin-top: 680px;
+    margin-left: 500px;
+    border-radius: 7px;
+}
+
+#folderImg5{
+    width: 50px;
+    margin-left: 10px;
+}
+
+#appstore{
+    width: 40px;
+}
+
+#vsCode{
+    width: 40px;
+}
+
+#chrome{
+    width: 40px;
+}
+
